@@ -1,0 +1,28 @@
+body{
+    color: white;
+}
+
+
+.big{
+ height: 100px;
+ width: 500px;
+ background-color: #101010;
+ display: flex;
+flex-direction: column;
+ justify-content: center;
+ text-decoration: none;
+    color: white;
+
+    padding: 0.5rem 0.75rem;
+}
+
+.small a{
+    text-decoration: none;
+    color: red;
+}
+
+.small{
+    line-height: 2rem;
+    gap: 10px;
+
+}

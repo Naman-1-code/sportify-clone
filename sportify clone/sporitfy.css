@@ -1,0 +1,422 @@
+body{
+  
+  font-family: "Montserrat", sans-serif; 
+  margin: 0px;
+  padding: 0px;
+  background-color: #000;
+  color: white;
+  overflow: hidden;
+  
+}
+
+ .main{
+  display: flex;
+  height: 100vh;
+ 
+ }
+ 
+.navbar{
+ position: fixed;
+ top: 0px;
+ height: 50px;
+ width: 100%;
+ background-color: pink;
+ display: flex;
+ margin-left: 5px;
+ margin-top: 2px;
+ margin-right: 5px;
+ border-radius: 4px;
+ background-color: #121212;
+
+ }
+
+
+ 
+ .navsmall{
+  height: 50px;
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  padding-left: 0.75rem;
+
+ 
+ }
+
+ .navsmalls{
+  height: 30px;
+  width: 220px;
+  display: flex;
+  justify-content:flex-start;
+  align-items: center;
+  gap: 12px;
+  padding-left: 15px;
+  font-size: 10px;
+  font-weight: 700;
+  border-radius: 70px;
+  border: 1px solid white;
+  opacity: 0.7;
+ }
+ .navsmall img{
+  opacity: 0.7;
+ }
+ .navsmall img :hover{
+  opacity: 1;
+ }
+
+ .navsmall i{
+  opacity: 0.7;
+ }
+ .navsmall i :hover{
+  opacity: 1;
+ }
+ .navsmalls i{
+  font-size: 14px;
+ }
+
+   .navsmalls:hover{                  /*    psedoclass for hover effect */
+ 
+   opacity: 1;
+ }
+  
+ 
+
+ #inside{
+  height: 25px;
+  width: 25px;
+  overflow: hidden;
+ }
+ img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+ }
+
+
+ .navbig{
+  height:50px;
+  width: 550px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-right: 0.75rem;
+  line-height: 50px;
+  
+
+ 
+ }
+ .navbigs{
+  display: flex;
+  align-items: center;
+  line-height: 50px;
+  opacity: 0.7;
+  font-size: 10px;
+ }
+
+ .navbigs:hover{                       /*  // psedoclass for hower effect */
+  display: flex;
+  align-items: center;
+  line-height: 50px;
+  opacity: 1;
+  font-size: 10px;
+ }
+
+.navbigs button{
+   border-radius: 70px;
+  height: 22px;
+  width: 70px;
+  font-size: 10px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+
+
+ .sidebar{
+ width: 244px;
+ margin-top: 55px;
+ margin-left: 5px;
+ margin-bottom: 8px;
+ border-radius: 2%;
+ background-color: #121212;
+ padding-left: 6px;
+ padding-right: 6px;
+ }
+ 
+ .content-box{
+  flex: 1;
+  margin-top: 55px;
+  margin-left: 5px;
+  margin-bottom: 8px;
+  border-radius: 2%;
+  background-color: #121212;
+  overflow: auto;
+ }
+.content-box::-webkit-scrollbar {
+  width: 8px;
+}
+
+
+ .music-player{
+  position: fixed;
+  bottom: 0px;
+  height: 50px;
+  width: 100%;
+  margin-top: 2px;
+  background-color:#121212;
+
+ }
+ .libaray{
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  border-radius: 2%;
+
+ }
+ .lib-space{
+margin: 0.5rem;
+display: flex;
+gap: 0.75rem;
+  
+  
+ }
+ .lib-space a{
+  text-decoration: none;
+  color: white;
+  font-size: 0.75rem;
+  opacity: 0.7;
+ }
+  .lib-space a:hover{               /*     psedoclass for hovereffect */
+  text-decoration: none;
+  color: white;
+  font-size: 0.75rem;
+  opacity: 1;
+ }
+ 
+ 
+ .lib-space img{
+  height: 0.8rem;
+  width: 0.8rem;
+  font-size: 0.5rem;
+  opacity: 0.7;
+ }
+  
+  .lib-space img:hover{             /*      psedoclass for hovereffect */
+  height: 0.8rem;
+  width: 0.8rem;
+  font-size: 0.5rem;
+  opacity: 1;
+ }
+ .lib-space i{
+  height:0.4rem;
+  width: 0.7rem;
+  margin-left: 0.5rem;
+  margin-left: 0.5rem;
+  font-size: 0.75rem;
+  opacity: 0.7;
+ }
+   .lib-space i:hover{             /*     psedoclass for hovereffect */
+  height:0.4rem;
+  width: 0.7rem;
+  margin-left: 0.5rem;
+  margin-left: 0.5rem;
+  font-size: 0.75rem;
+  opacity: 1;
+ }
+.contanier{
+  height: 170px;
+  overflow-y: auto;
+  margin-bottom: 28px;
+}
+/* Scrollbar Styling */
+.contanier::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* .contanier::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+} */
+
+/* .contanier::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+} */
+
+/* .contanier::-webkit-scrollbar-thumb:hover {
+  background: #555;
+} */
+
+ .box{
+  background-color: #232323;
+  height: 4.5rem;
+  padding: 0.75rem 1rem;
+  border-radius:10px;
+  margin-bottom: 20px;
+
+ }
+ .box-1{
+  height: 1.25rem;
+  font-size: 0.65rem;
+    font-weight: 700;
+    margin-top: 2px;
+ }
+ .box-2{
+  height: 1rem;
+  font-size: 0.47rem;
+  margin-top: 2px;
+  margin-bottom: 0.48rem;
+  
+  font-weight: 700;
+ }
+
+ .box button{
+  border-radius: 70px;
+  height: 22px;
+  width: 88px;
+  font-size: 10px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+ }
+
+.policy{
+  display: flex;
+  font-size: 7px;
+   margin-top: 12px;
+    gap: 10px;
+    padding-left: 10px;
+    opacity: 0.7;
+}
+
+#English{
+  width: 65px;
+  height: 18px;
+  border: 1px solid white;
+  border-radius:70px ;
+  font-size: 8px;
+  display: flex;
+  justify-content:space-evenly;
+  align-items: center;
+  margin-top: 21px;
+  margin-left: 12px;
+  font-weight: 700;
+}
+
+
+.heading{
+  height: 28px;
+  font-size: 15px;
+  margin-top: 10px;
+  margin-left: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  
+  padding-bottom: 12px;
+  font-weight: 700;
+  
+}
+
+
+
+ .album{
+  height: 160px;
+   display: flex;
+  padding-left: 20px;
+   gap: 12px;
+   
+  
+ } 
+
+.album-box-1{
+  height: 110px;
+  width: 110px;
+  border-radius: 10px;
+  margin-right: 0px;
+  margin-left: 10px;
+  overflow: hidden;
+}
+.album-box-1 img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.circle{
+  border-radius: 50%;
+}
+.album-box-2{
+  width: 110px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.song{
+   font-size: 10px;
+   margin-top: 7px;
+   margin-bottom: 7px;
+   font-weight: 700;
+  
+}
+.name{
+  font-size: 9px;
+  opacity: 0.7;
+  
+  
+}
+.footer{
+  height: 180px;
+  width: 90%;
+  border-top: 1px solid white;
+  border-bottom:  1px solid white;
+  display: flex;
+  justify-content: space-between;
+ 
+  align-items: center; 
+  margin:8% 5%;
+ 
+}
+.footer-box{
+  height: 60%;
+   
+  font-size:8px;
+  font-weight: 700;
+  color: rgba(255,255,255, 0.7);
+   line-height:20px ;
+}
+.footer-box-heading{
+color: rgba(255,255,255, 1);
+}
+
+
+.footerlast{
+ 
+  gap: 12px;
+  font-size:16px;
+  color:rgba(255,255,255, 0.7);
+  display: flex;
+  justify-content: center;
+  height: 100px;
+  width: 70px;
+ 
+  
+}
+
+  
+
+ .footerlast  :hover{
+ 
+  color:rgba(255,255,255, 1);
+
+
+  cursor: pointer;
+ }
+ 
+.ending{
+  font-size: 8px;
+  font-weight:700;
+  margin-left: 30px;
+  opacity: 0.7;
+}
